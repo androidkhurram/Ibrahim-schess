@@ -1,0 +1,7 @@
+{
+  "name": "Ibrahim's Chess Journey",
+  "description": "A kid-friendly AI chess coach that guides Ibrahim and his dad through 10 progressive full-game steps on their physical board.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
